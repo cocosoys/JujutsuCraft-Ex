@@ -1,0 +1,29 @@
+node-role: HYBRID_AUTHORITY
+authority-node-id: server-1
+authority-poll-ticks: 40
+placeholder-freshness-ms: 15000
+authority-handoff-stale-ms: 30000
+cache-flush-ticks: 200
+
+transport:
+  type: NONE
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    password: ""
+    database: 0
+    timeout-ms: 3000
+    player-channel: "jujutsucraftex:player"
+    map-channel: "jujutsucraftex:map"
+
+gameplay:
+  enabled: true
+  effect-duration-ticks: 60
+  speed-bonus-level-threshold: 10
+  speed-bonus-amplifier: 0
+  resistance-bonus-fame-threshold: 100
+  resistance-bonus-amplifier: 0
+  low-curse-power-threshold: 0.25
+  low-curse-power-reminder-ms: 30000
+  low-curse-power-message: "&cYour cursed energy is running low."
+  announce-technique-change: true

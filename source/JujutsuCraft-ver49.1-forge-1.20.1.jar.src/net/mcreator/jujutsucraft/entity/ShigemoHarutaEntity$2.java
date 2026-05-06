@@ -1,0 +1,155 @@
+/*     */ package net.mcreator.jujutsucraft.entity;
+/*     */ 
+/*     */ import net.mcreator.jujutsucraft.procedures.LogicAttackTargetStartProcedure;
+/*     */ import net.minecraft.world.entity.Entity;
+/*     */ import net.minecraft.world.entity.Mob;
+/*     */ import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
+/*     */ import net.minecraft.world.level.Level;
+/*     */ import net.minecraft.world.level.LevelAccessor;
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ 
+/*     */ class null
+/*     */   extends NearestAttackableTargetGoal
+/*     */ {
+/*     */   null(Mob arg0, Class arg1, boolean arg2, boolean arg3) {
+/* 129 */     super(arg0, arg1, arg2, arg3);
+/*     */   }
+/*     */   public boolean m_8036_() {
+/* 132 */     double x = ShigemoHarutaEntity.this.m_20185_();
+/* 133 */     double y = ShigemoHarutaEntity.this.m_20186_();
+/* 134 */     double z = ShigemoHarutaEntity.this.m_20189_();
+/* 135 */     ShigemoHarutaEntity shigemoHarutaEntity = ShigemoHarutaEntity.this;
+/* 136 */     Level world = ShigemoHarutaEntity.this.m_9236_();
+/* 137 */     return (super.m_8036_() && LogicAttackTargetStartProcedure.execute((LevelAccessor)world, (Entity)shigemoHarutaEntity));
+/*     */   }
+/*     */ 
+/*     */   
+/*     */   public boolean m_8045_() {
+/* 142 */     double x = ShigemoHarutaEntity.this.m_20185_();
+/* 143 */     double y = ShigemoHarutaEntity.this.m_20186_();
+/* 144 */     double z = ShigemoHarutaEntity.this.m_20189_();
+/* 145 */     ShigemoHarutaEntity shigemoHarutaEntity = ShigemoHarutaEntity.this;
+/* 146 */     Level world = ShigemoHarutaEntity.this.m_9236_();
+/* 147 */     return (super.m_8045_() && LogicAttackTargetStartProcedure.execute((LevelAccessor)world, (Entity)shigemoHarutaEntity));
+/*     */   }
+/*     */ }
+
+
+/* Location:              D:\LifeTools\Google\Chrome\下载\JujutsuCraft-ver49.1-forge-1.20.1.jar!\net\mcreator\jujutsucraft\entity\ShigemoHarutaEntity$2.class
+ * Java compiler version: 17 (61.0)
+ * JD-Core Version:       1.1.3
+ */

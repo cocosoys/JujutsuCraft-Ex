@@ -1,0 +1,30 @@
+/*    */ package net.mcreator.jujutsucraft.entity.model;
+/*    */ 
+/*    */ import net.mcreator.jujutsucraft.entity.EntityJacobsLadderCircleEntity;
+/*    */ import net.minecraft.resources.ResourceLocation;
+/*    */ import software.bernie.geckolib.core.animatable.GeoAnimatable;
+/*    */ import software.bernie.geckolib.model.GeoModel;
+/*    */ 
+/*    */ public class EntityJacobsLadderCircleModel
+/*    */   extends GeoModel<EntityJacobsLadderCircleEntity>
+/*    */ {
+/*    */   public ResourceLocation getAnimationResource(EntityJacobsLadderCircleEntity entity) {
+/* 12 */     return new ResourceLocation("jujutsucraft", "animations/jacobs_ladder.animation.json");
+/*    */   }
+/*    */ 
+/*    */   
+/*    */   public ResourceLocation getModelResource(EntityJacobsLadderCircleEntity entity) {
+/* 17 */     return new ResourceLocation("jujutsucraft", "geo/jacobs_ladder.geo.json");
+/*    */   }
+/*    */ 
+/*    */   
+/*    */   public ResourceLocation getTextureResource(EntityJacobsLadderCircleEntity entity) {
+/* 22 */     return new ResourceLocation("jujutsucraft", "textures/entities/" + entity.getTexture() + ".png");
+/*    */   }
+/*    */ }
+
+
+/* Location:              D:\LifeTools\Google\Chrome\下载\JujutsuCraft-ver49.1-forge-1.20.1.jar!\net\mcreator\jujutsucraft\entity\model\EntityJacobsLadderCircleModel.class
+ * Java compiler version: 17 (61.0)
+ * JD-Core Version:       1.1.3
+ */

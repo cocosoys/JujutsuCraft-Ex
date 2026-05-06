@@ -1,0 +1,24 @@
+name: JujutsuCraft-Ex
+version: '1.0-SNAPSHOT'
+main: soys.plugins.jujutsuCraftEx.JujutsuCraftEx
+api-version: '1.20'
+softdepend:
+  - PlaceholderAPI
+commands:
+  jjcexattr:
+    description: Show a paged JujutsuCraft attribute panel for a player.
+    usage: /jjcexattr [player] [page]
+    aliases:
+      - jjattr
+    permission: jujutsucraftex.attributes
+  jjcexstatus:
+    description: Show the current JujutsuCraft-Ex snapshot view for a player.
+    usage: /jjcexstatus [player]
+    permission: jujutsucraftex.status
+permissions:
+  jujutsucraftex.attributes:
+    default: true
+  jujutsucraftex.attributes.others:
+    default: op
+  jujutsucraftex.status:
+    default: op

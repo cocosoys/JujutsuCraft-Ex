@@ -1,0 +1,31 @@
+/*    */ package net.mcreator.jujutsucraft.procedures;
+/*    */ 
+/*    */ import net.mcreator.jujutsucraft.init.JujutsucraftModItems;
+/*    */ import net.mcreator.jujutsucraft.network.JujutsucraftModVariables;
+/*    */ import net.minecraft.world.entity.Entity;
+/*    */ import net.minecraft.world.item.ItemStack;
+/*    */ import net.minecraft.world.level.ItemLike;
+/*    */ import net.minecraft.world.level.LevelAccessor;
+/*    */ 
+/*    */ public class SelectIshigoriProcedure {
+/*    */   public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+/* 12 */     if (entity == null) {
+/*    */       return;
+/*    */     }
+/* 15 */     double _setval = 12.0D;
+/* 16 */     entity.getCapability(JujutsucraftModVariables.PLAYER_VARIABLES_CAPABILITY, null).ifPresent(capability -> {
+/*    */           capability.PlayerCurseTechnique = _setval;
+/*    */           
+/*    */           capability.syncPlayerVariables(entity);
+/*    */         });
+/* 21 */     SelectedProcedure.execute(world, x, y, z, entity);
+/* 22 */     SelectedArmorEquipProcedure.execute(entity, new ItemStack((ItemLike)JujutsucraftModItems.CLOTHES_ISHIGORI_CHESTPLATE.get()), new ItemStack((ItemLike)JujutsucraftModItems.UNIFORM_NORMAL_BOOTS.get()), new ItemStack((ItemLike)JujutsucraftModItems.CLOTHES_ISHIGORI_HELMET
+/* 23 */           .get()), new ItemStack((ItemLike)JujutsucraftModItems.CLOTHES_ISHIGORI_LEGGINGS.get()), ItemStack.f_41583_, ItemStack.f_41583_, ItemStack.f_41583_, ItemStack.f_41583_);
+/*    */   }
+/*    */ }
+
+
+/* Location:              D:\LifeTools\Google\Chrome\下载\JujutsuCraft-ver49.1-forge-1.20.1.jar!\net\mcreator\jujutsucraft\procedures\SelectIshigoriProcedure.class
+ * Java compiler version: 17 (61.0)
+ * JD-Core Version:       1.1.3
+ */
